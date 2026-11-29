@@ -1,19 +1,16 @@
 {
- "updated": "2026-11-29 15:38",
+ "updated": "2026-11-30 00:23",
  "dollar": {
   "rate": 12018,
   "diff": 16,
   "manba": "CBU"
  },
  "obhavo": {
-  "temp": 11,
-  "desc": "To'liq bulutli",
-  "hi": 12,
-  "lo": 4
+  "error": "HTTP 429: {\"reason\":\"Daily API request limit exceeded. Please try again tomorrow"
  },
  "instagram": {
   "username": "metart_shop",
-  "followers": 6071,
+  "followers": 6070,
   "media_count": 163,
   "posts": [
    {
