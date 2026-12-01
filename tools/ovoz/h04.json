@@ -1,0 +1,504 @@
+{
+ "voice": "uz-UZ-SardorNeural",
+ "rate": "+15%",
+ "items": [
+  {
+   "video": "reels/h04-01-yangi-yil.mp4",
+   "out": "reels/h04-01-yangi-yil-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Yangi yilgacha to'rt hafta qoldi! Sovg'a hali yo'qmi?"
+    ],
+    [
+     3.1,
+     "Futbolchi do'stingizga — klub soati."
+    ],
+    [
+     4.8,
+     "Ronaldo muxlisiga — bir yuz qirq to'qqiz ming."
+    ],
+    [
+     6.7,
+     "Dadangizga esa — gerb soati. Galstuk dam olsin!"
+    ],
+    [
+     8.5,
+     "Sovg'ani Telegramdagi Metart shop botida tanlang!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h04-02-bot-60s.mp4",
+   "out": "reels/h04-02-bot-60s-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Taymer yoqildi! Oltmish soniya."
+    ],
+    [
+     3.1,
+     "Botga logotipingizni yuborasiz."
+    ],
+    [
+     4.9,
+     "Soatingizni darhol ko'rasiz."
+    ],
+    [
+     6.7,
+     "Buyurtma berasiz — tamom! Choy ham sovimadi."
+    ],
+    [
+     8.5,
+     "Hoziroq Telegramdagi Metart shop botida sinab ko'ring!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h04-03-liverpool-rang.mp4",
+   "out": "reels/h04-03-liverpool-rang-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Liverpul muxlislari! Qizilmi yoki qora?"
+    ],
+    [
+     3.1,
+     "Bir — qizil, klub rangida."
+    ],
+    [
+     4.9,
+     "Ikki — qora, har qanday devorga mos."
+    ],
+    [
+     6.7,
+     "Izohga raqamini yozing, bahslashamiz!"
+    ],
+    [
+     8.6,
+     "Rangingizni Metart shop botiga yozing!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h04-04-el-clasico.mp4",
+   "out": "reels/h04-04-el-clasico-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "El Klasiko endi uyingizda!"
+    ],
+    [
+     3.1,
+     "Real Madrid — bir yuz ellik ming so'm."
+    ],
+    [
+     5.0,
+     "Barselona — shuncha."
+    ],
+    [
+     6.9,
+     "Oilada ikkala muxlis bo'lsa — ikkalasini oling, tinchlik bo'ladi!"
+    ],
+    [
+     9.1,
+     "Tanlovingizni Telegramdagi Metart shop botiga yozing!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h04-05-dxf-darhol.mp4",
+   "out": "reels/h04-05-dxf-darhol-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Usta! DXF yuboring — lazer narxi darhol."
+    ],
+    [
+     3.1,
+     "Bir-ikki millimetr — metriga uch ming besh yuz so'm."
+    ],
+    [
+     4.9,
+     "Uch-to'rt millimetr — besh ming so'm."
+    ],
+    [
+     6.7,
+     "Kesamiz, bo'yaymiz, yetkazamiz."
+    ],
+    [
+     8.6,
+     "DXF faylni Metart shop botiga yuboring!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h04-06-manu-100dan-arzon.mp4",
+   "out": "reels/h04-06-manu-100dan-arzon-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Yuz mingdan arzon zo'r sovg'a bormi? Bor!"
+    ],
+    [
+     3.1,
+     "Manchester Yunayted metall soati."
+    ],
+    [
+     4.9,
+     "Atigi to'qson to'qqiz ming so'm. Hamyon ham xursand!"
+    ],
+    [
+     6.9,
+     "Buyurtma uchun Telegramdagi Metart shop botiga yozing!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h04-07-real-test.mp4",
+   "out": "reels/h04-07-real-test-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Haqiqiy Real muxlisimisiz? Kichik test!"
+    ],
+    [
+     3.1,
+     "Savol: Real necha marta Chempionlar ligasini yutgan? Javobni izohga yozing."
+    ],
+    [
+     5.7,
+     "Bilsangiz — bu soat aynan siz uchun."
+    ],
+    [
+     7.7,
+     "Buyurtma uchun Telegramdagi Metart shop botiga yozing!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h04-08-ofis-devor.mp4",
+   "out": "reels/h04-08-ofis-devor-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Ofisingiz devori bo'sh turibdimi? Yaxshi emas!"
+    ],
+    [
+     3.1,
+     "Do'koningizga — mahsulotingiz shaklida soat."
+    ],
+    [
+     5.1,
+     "Logotip — chizma — metall soat. Hammasi oddiy."
+    ],
+    [
+     7.1,
+     "Logotipingizni Metart shop botiga yuboring!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h04-09-kuchuk.mp4",
+   "out": "reels/h04-09-kuchuk-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Kuchugingiz ovqatni polga sochyaptimi?"
+    ],
+    [
+     3.1,
+     "Metall idish stendi — bir yuz o'ttiz to'qqiz ming to'qqiz yuz so'm."
+    ],
+    [
+     5.1,
+     "Ismi bilan ham yasaymiz. Kuchuk ham brendli bo'ladi!"
+    ],
+    [
+     7.0,
+     "Kuchugingiz ismini Metart shop botiga yozing!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h04-10-barca-burchak.mp4",
+   "out": "reels/h04-10-barca-burchak-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Barsa muxlislari, savol bor!"
+    ],
+    [
+     3.1,
+     "Old tomondan chiroylimi?"
+    ],
+    [
+     4.8,
+     "Yoki yon tomondan?"
+    ],
+    [
+     6.6,
+     "Bir yuz ellik ming so'm, olti xil rang."
+    ],
+    [
+     8.6,
+     "Buyurtma uchun Telegramdagi Metart shop botiga yozing!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h04-11-xonada-sina.mp4",
+   "out": "reels/h04-11-xonada-sina-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Xonangizda qanday turadi? Botda sinab ko'ring!"
+    ],
+    [
+     3.1,
+     "Xona rasmini yuborasiz."
+    ],
+    [
+     4.9,
+     "Bot soatni devoringizga qo'yib ko'rsatadi. Mix qoqmasdan!"
+    ],
+    [
+     7.0,
+     "Xona rasmini Metart shop botiga yuboring!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h04-12-uy-tartib.mp4",
+   "out": "reels/h04-12-uy-tartib-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Yangi yilga uyni yangilaymiz!"
+    ],
+    [
+     3.1,
+     "Gullar uchun metall stellaj."
+    ],
+    [
+     4.9,
+     "Hilol chiroq — kechki iliqlik."
+    ],
+    [
+     6.8,
+     "O'lchamingizni Telegramdagi Metart shop botiga yozing!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h04-13-150-ming.mp4",
+   "out": "reels/h04-13-150-ming-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Bir yuz ellik ming so'mga nima olasiz?"
+    ],
+    [
+     3.1,
+     "Chelsi!"
+    ],
+    [
+     4.6,
+     "Manchester Siti!"
+    ],
+    [
+     6.1,
+     "Real Madrid!"
+    ],
+    [
+     7.6,
+     "Yoki Barselona! Qiyin tanlov."
+    ],
+    [
+     9.1,
+     "Tanlovingizni Metart shop botiga yozing!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h04-14-bugun-buyurtma.mp4",
+   "out": "reels/h04-14-bugun-buyurtma-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Dushanba buyurtma bering..."
+    ],
+    [
+     2.7,
+     "Ikki-uch kunda soat qo'lingizda."
+    ],
+    [
+     4.7,
+     "Dam olish kuni — devorda!"
+    ],
+    [
+     6.7,
+     "Buyurtma uchun Telegramdagi Metart shop botiga yozing!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h04-15-london-manchester.mp4",
+   "out": "reels/h04-15-london-manchester-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "London yoki Manchester? Izohga yozing!"
+    ],
+    [
+     3.1,
+     "London — Arsenal."
+    ],
+    [
+     4.7,
+     "Manchester — Siti, bir yuz ellik ming."
+    ],
+    [
+     6.5,
+     "Manchester — Yunayted, to'qson to'qqiz ming."
+    ],
+    [
+     8.3,
+     "Klubingizni Metart shop botiga yozing!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h04-16-konstitutsiya.mp4",
+   "out": "reels/h04-16-konstitutsiya-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Sakkizinchi dekabr — Konstitutsiya kuni bilan! Bayramingiz muborak!"
+    ],
+    [
+     3.1,
+     "O'zbekiston gerbi — metall soatda."
+    ],
+    [
+     5.0,
+     "Oq bo'rilar soati — ikki yuz ming so'm."
+    ],
+    [
+     7.0,
+     "Buyurtma uchun Telegramdagi Metart shop botiga yozing!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h04-17-dost-10.mp4",
+   "out": "reels/h04-17-dost-10-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Do'stingizni taklif qiling — ikkalangizga o'n foiz chegirma!"
+    ],
+    [
+     3.1,
+     "Botda chegirma olish tugmasini bosing."
+    ],
+    [
+     5.1,
+     "Havolani do'stingizga yuboring. Do'stlik foydali bo'ldi!"
+    ],
+    [
+     7.0,
+     "Taklif havolasi — Telegramdagi Metart shop botida!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h04-18-islomiy.mp4",
+   "out": "reels/h04-18-islomiy-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Mehmonxonangizga nafis naqsh — islomiy naqshli soat."
+    ],
+    [
+     3.1,
+     "Hilol chiroq bilan juft — yanada chiroyli."
+    ],
+    [
+     5.3,
+     "Buyurtma uchun Telegramdagi Metart shop botiga yozing!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h04-19-ronaldo-barsa.mp4",
+   "out": "reels/h04-19-ronaldo-barsa-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Abadiy bahs: Ronaldu yoki Barsa? Izohda jang!"
+    ],
+    [
+     3.1,
+     "Ronaldu jamoasi — bir yuz qirq to'qqiz ming."
+    ],
+    [
+     5.0,
+     "Barsa jamoasi — bir yuz ellik ming."
+    ],
+    [
+     6.9,
+     "Jamoangizni Metart shop botiga yozing!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h04-20-qaysi-qimmat.mp4",
+   "out": "reels/h04-20-qaysi-qimmat-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Qaysi biri qimmatroq? A yoki B? Taxmin qiling!"
+    ],
+    [
+     3.1,
+     "A — Manchester Yunayted."
+    ],
+    [
+     4.7,
+     "B — Oq bo'rilar."
+    ],
+    [
+     6.3,
+     "Javob: B — ikki yuz ming, A — to'qson to'qqiz ming. Topdingizmi?"
+    ],
+    [
+     8.6,
+     "Narxlar — Telegramdagi Metart shop botida!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h04-21-esda-qoladi.mp4",
+   "out": "reels/h04-21-esda-qoladi-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Gul uch kunda so'liydi. Soat — yillab turadi."
+    ],
+    [
+     3.3,
+     "Har safar vaqtga qaraganda sizni eslashadi."
+    ],
+    [
+     5.6,
+     "Yangi yil sovg'asi — ikki-uch kunda tayyor."
+    ],
+    [
+     7.7,
+     "Sovg'ani Telegramdagi Metart shop botida tanlang!"
+    ]
+   ]
+  }
+ ]
+}

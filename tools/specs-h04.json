@@ -1,0 +1,586 @@
+[
+ {
+  "id": "h04-01-yangi-yil",
+  "end": "Sovg'ani botda tanlang:",
+  "clips": [
+   {
+    "src": "img/real-madrid-soat-1.jpg",
+    "top": "Yangi yilgacha 4 hafta qoldi!",
+    "bot": "Sovg'a hali yo'qmi?",
+    "small": "До Нового года 4 недели!",
+    "d": 3.0
+   },
+   {
+    "src": "img/barselona-soat-1.jpg",
+    "top": "Futbolchi do'stingizga",
+    "small": "Другу-футболисту",
+    "d": 1.7
+   },
+   {
+    "src": "img/ronaldo-soat-1.jpg",
+    "top": "Ronaldo muxlisiga — 149 000",
+    "small": "Фанату Роналду — 149 000 сум",
+    "d": 1.9
+   },
+   {
+    "src": "img/gerb-soat-1.jpg",
+    "top": "Dadangizga — gerb soati",
+    "small": "Папе — часы с гербом",
+    "d": 1.8
+   }
+  ]
+ },
+ {
+  "id": "h04-02-bot-60s",
+  "end": "Hoziroq sinab ko'ring:",
+  "clips": [
+   {
+    "src": "ig/src/51662a62.jpg",
+    "white": true,
+    "top": "Taymer: 60 soniya",
+    "bot": "Logotipdan soatgacha",
+    "small": "60 секунд: от логотипа до часов",
+    "d": 3.0
+   },
+   {
+    "src": "img/nasaf-soat-1.jpg",
+    "top": "1. Botga logotip yuborasiz",
+    "small": "Отправляете логотип боту",
+    "d": 1.8
+   },
+   {
+    "src": "img/man-city-soat-1.jpg",
+    "top": "2. Soatingizni darhol ko'rasiz",
+    "small": "Сразу видите свои часы",
+    "d": 1.8
+   },
+   {
+    "src": "img/arsenal-soat-2.jpg",
+    "top": "3. Buyurtma — tamom!",
+    "small": "Заказ — готово!",
+    "d": 1.8
+   }
+  ]
+ },
+ {
+  "id": "h04-03-liverpool-rang",
+  "end": "Rangingizni botga yozing:",
+  "clips": [
+   {
+    "src": "ig/src/99f01c46.jpg",
+    "top": "Liverpool muxlisi: qizil yoki qora?",
+    "bot": "Izohga 1 yoki 2",
+    "small": "Красные или чёрные? 1 или 2",
+    "d": 3.0
+   },
+   {
+    "src": "ig/src/99f01c46.jpg",
+    "top": "1 — qizil, klub rangida",
+    "small": "1 — красные",
+    "d": 1.8
+   },
+   {
+    "src": "ig/src/92ca88a4.jpg",
+    "top": "2 — qora, har devorga mos",
+    "small": "2 — чёрные",
+    "d": 1.8
+   },
+   {
+    "src": "img/liverpool-soat-2.jpg",
+    "top": "Qaysi biri? Izohda kutamiz",
+    "small": "Пишите в комментариях",
+    "d": 1.9
+   }
+  ]
+ },
+ {
+  "id": "h04-04-el-clasico",
+  "end": "Tanlovingizni botga yozing:",
+  "clips": [
+   {
+    "src": "img/real-madrid-soat-2.jpg",
+    "top": "El Clasico endi uyingizda",
+    "bot": "Oq yoki ko'k-qizil?",
+    "small": "Эль-Класико у вас дома",
+    "d": 3.0
+   },
+   {
+    "src": "img/real-madrid-soat-1.jpg",
+    "top": "Real Madrid — 150 000 so'm",
+    "small": "Реал Мадрид — 150 000 сум",
+    "d": 1.9
+   },
+   {
+    "src": "img/barselona-soat-2.jpg",
+    "top": "Barselona — 150 000 so'm",
+    "small": "Барселона — 150 000 сум",
+    "d": 1.9
+   },
+   {
+    "src": "img/barselona-soat-1.jpg",
+    "top": "Oilada ikkala muxlis bo'lsa — ikkalasini oling",
+    "small": "Берите обе!",
+    "d": 2.2
+   }
+  ]
+ },
+ {
+  "id": "h04-05-dxf-darhol",
+  "end": "DXF faylni botga yuboring:",
+  "clips": [
+   {
+    "src": "ig/src/0efad97f.jpg",
+    "white": true,
+    "top": "DXF yuboring — lazer narxi darhol",
+    "bot": "Qo'ng'iroq, kutish yo'q",
+    "small": "Отправьте DXF — цена сразу",
+    "d": 3.0
+   },
+   {
+    "src": "ig/src/0efad97f.jpg",
+    "white": true,
+    "top": "1–2 mm: 3 500 so'm/metr",
+    "small": "1–2 мм: 3 500 сум/м",
+    "d": 1.8
+   },
+   {
+    "src": "ig/src/51662a62.jpg",
+    "white": true,
+    "top": "3–4 mm: 5 000 so'm/metr",
+    "small": "3–4 мм: 5 000 сум/м",
+    "d": 1.8
+   },
+   {
+    "src": "img/nasaf-soat-1.jpg",
+    "top": "Kesamiz, bo'yaymiz, yetkazamiz",
+    "small": "Режем, красим, доставляем",
+    "d": 1.9
+   }
+  ]
+ },
+ {
+  "id": "h04-06-manu-100dan-arzon",
+  "end": "Buyurtma bot:",
+  "clips": [
+   {
+    "src": "ig/src/09a703b6.jpg",
+    "top": "100 mingdan arzon sovg'a bormi?",
+    "bot": "Bor!",
+    "small": "Подарок дешевле 100 000?",
+    "d": 3.0
+   },
+   {
+    "src": "ig/src/d5049066.jpg",
+    "top": "Man United metall soati",
+    "small": "Часы «Манчестер Юнайтед»",
+    "d": 1.8
+   },
+   {
+    "src": "img/man-united-soat-1.jpg",
+    "top": "Atigi 99 000 so'm",
+    "small": "Всего 99 000 сум",
+    "d": 2.0
+   }
+  ]
+ },
+ {
+  "id": "h04-07-real-test",
+  "end": "Javobni botga ham yozing:",
+  "clips": [
+   {
+    "src": "ig/src/fe9bfed5.jpg",
+    "top": "Haqiqiy Real muxlisimisiz? Test!",
+    "bot": "Javob — izohda",
+    "small": "Тест для фанатов Реала",
+    "d": 3.0
+   },
+   {
+    "src": "img/real-madrid-soat-1.jpg",
+    "top": "Savol: Real necha marta Chempionlar ligasini yutgan?",
+    "small": "Сколько раз Реал выигрывал ЛЧ?",
+    "d": 2.6
+   },
+   {
+    "src": "ig/src/372e9659.jpg",
+    "top": "Bilsangiz — bu soat sizniki",
+    "small": "150 000 сум",
+    "d": 2.0
+   }
+  ]
+ },
+ {
+  "id": "h04-08-ofis-devor",
+  "end": "Logotipingizni botga yuboring:",
+  "clips": [
+   {
+    "src": "img/avtoservis-soat-1.jpg",
+    "top": "Ofisingiz devori bo'sh turibdimi?",
+    "bot": "Logotipingiz u yerda bo'lsin",
+    "small": "Пустая стена в офисе?",
+    "d": 3.0
+   },
+   {
+    "src": "img/tufli-soat-1.jpg",
+    "top": "Do'kon uchun — mahsulotingiz shaklida",
+    "small": "Для магазина — в форме товара",
+    "d": 2.0
+   },
+   {
+    "src": "ig/src/51662a62.jpg",
+    "white": true,
+    "top": "Logotip → chizma → metall soat",
+    "small": "Логотип → чертёж → часы",
+    "d": 2.0
+   }
+  ]
+ },
+ {
+  "id": "h04-09-kuchuk",
+  "end": "Ismini botga yozing:",
+  "clips": [
+   {
+    "src": "img/it-idish-stend-1.jpg",
+    "top": "Kuchugingiz ovqatni polga sochyaptimi?",
+    "bot": "Yechim bor",
+    "small": "Собака разбрасывает еду?",
+    "d": 3.0
+   },
+   {
+    "src": "img/it-idish-stend-1.jpg",
+    "top": "Metall idish stendi — 139 900 so'm",
+    "small": "Подставка для мисок — 139 900 сум",
+    "d": 2.0
+   },
+   {
+    "src": "img/ismli-idish-1.jpg",
+    "top": "Ismi bilan ham yasaymiz",
+    "small": "Можно с именем питомца",
+    "d": 1.9
+   }
+  ]
+ },
+ {
+  "id": "h04-10-barca-burchak",
+  "end": "Buyurtma bot:",
+  "clips": [
+   {
+    "src": "ig/src/672cc789.jpg",
+    "top": "Barsa muxlislari, savol!",
+    "bot": "Qaysi burchakdan chiroyli?",
+    "small": "С какого ракурса красивее?",
+    "d": 3.0
+   },
+   {
+    "src": "ig/src/672cc789.jpg",
+    "top": "Old tomondan…",
+    "small": "Спереди…",
+    "d": 1.7
+   },
+   {
+    "src": "@ig/src/60c1de03.jpg",
+    "top": "…yoki yon tomondan?",
+    "small": "…или сбоку?",
+    "d": 1.8
+   },
+   {
+    "src": "img/barselona-soat-2.jpg",
+    "top": "150 000 so'm · 6 xil rang",
+    "small": "150 000 сум · 6 цветов",
+    "d": 2.0
+   }
+  ]
+ },
+ {
+  "id": "h04-11-xonada-sina",
+  "end": "Xona rasmini botga yuboring:",
+  "clips": [
+   {
+    "src": "img/liverpool-soat-2.jpg",
+    "top": "Xonangizda qanday turadi?",
+    "bot": "Botda sinab ko'ring!",
+    "small": "Как будет смотреться у вас?",
+    "d": 3.0
+   },
+   {
+    "src": "img/arsenal-soat-2.jpg",
+    "top": "Xona rasmini yuborasiz…",
+    "small": "Отправляете фото комнаты…",
+    "d": 1.8
+   },
+   {
+    "src": "img/chelsea-soat-1.jpg",
+    "top": "…bot soatni devoringizga qo'yadi",
+    "small": "…бот ставит часы на вашу стену",
+    "d": 2.1
+   }
+  ]
+ },
+ {
+  "id": "h04-12-uy-tartib",
+  "end": "O'lchamingizni botga yozing:",
+  "clips": [
+   {
+    "src": "img/kitob-polka-1.jpg",
+    "top": "Yangi yilga uyni yangilaymiz",
+    "bot": "Kichik o'zgarish — katta farq",
+    "small": "Обновим дом к Новому году",
+    "d": 3.0
+   },
+   {
+    "src": "img/gul-stellaj-1.jpg",
+    "top": "Gullar uchun stellaj",
+    "small": "Стеллаж для цветов",
+    "d": 1.8
+   },
+   {
+    "src": "img/hilol-chiroq-1.jpg",
+    "top": "Hilol chiroq — kechki iliqlik",
+    "small": "Светильник «Полумесяц»",
+    "d": 1.9
+   }
+  ]
+ },
+ {
+  "id": "h04-13-150-ming",
+  "end": "Tanlovingizni botga yozing:",
+  "clips": [
+   {
+    "src": "img/chelsea-soat-1.jpg",
+    "top": "150 000 so'mga nima olasiz?",
+    "bot": "Bittasini tanlang",
+    "small": "Что купить за 150 000 сум?",
+    "d": 3.0
+   },
+   {
+    "src": "img/chelsea-soat-1.jpg",
+    "top": "Chelsea",
+    "small": "Челси",
+    "d": 1.5
+   },
+   {
+    "src": "img/man-city-soat-1.jpg",
+    "top": "Man City",
+    "small": "Манчестер Сити",
+    "d": 1.5
+   },
+   {
+    "src": "img/real-madrid-soat-2.jpg",
+    "top": "Real Madrid",
+    "small": "Реал Мадрид",
+    "d": 1.5
+   },
+   {
+    "src": "img/barselona-soat-1.jpg",
+    "top": "Barselona",
+    "small": "Барселона",
+    "d": 1.5
+   }
+  ]
+ },
+ {
+  "id": "h04-14-bugun-buyurtma",
+  "end": "Buyurtma bot:",
+  "clips": [
+   {
+    "src": "ig/src/51662a62.jpg",
+    "white": true,
+    "top": "Dushanba buyurtma bering…",
+    "small": "Заказ в понедельник…",
+    "d": 2.6
+   },
+   {
+    "src": "ig/src/a6a6de1d.jpg",
+    "top": "…2–3 kunda soat qo'lingizda",
+    "small": "…через 2–3 дня у вас",
+    "d": 2.0
+   },
+   {
+    "src": "img/chelsea-soat-1.jpg",
+    "top": "Dam olish kuni — devorda!",
+    "small": "К выходным — на стене!",
+    "d": 2.0
+   }
+  ]
+ },
+ {
+  "id": "h04-15-london-manchester",
+  "end": "Klubingizni botga yozing:",
+  "clips": [
+   {
+    "src": "img/arsenal-soat-1.jpg",
+    "top": "London yoki Manchester?",
+    "bot": "Izohga shahringizni yozing",
+    "small": "Лондон или Манчестер?",
+    "d": 3.0
+   },
+   {
+    "src": "img/arsenal-soat-1.jpg",
+    "top": "London — Arsenal",
+    "small": "Арсенал",
+    "d": 1.6
+   },
+   {
+    "src": "img/man-city-soat-1.jpg",
+    "top": "Manchester — City (150 000)",
+    "small": "Манчестер Сити — 150 000",
+    "d": 1.8
+   },
+   {
+    "src": "img/man-united-soat-1.jpg",
+    "top": "Manchester — United (99 000)",
+    "small": "Манчестер Юнайтед — 99 000",
+    "d": 1.8
+   }
+  ]
+ },
+ {
+  "id": "h04-16-konstitutsiya",
+  "end": "Buyurtma bot:",
+  "clips": [
+   {
+    "src": "img/gerb-soat-1.jpg",
+    "top": "8-dekabr — Konstitutsiya kuni bilan!",
+    "bot": "Bayramingiz muborak",
+    "small": "С Днём Конституции!",
+    "d": 3.0
+   },
+   {
+    "src": "img/gerb-soat-1.jpg",
+    "top": "O'zbekiston gerbi — metall soatda",
+    "small": "Часы с гербом Узбекистана",
+    "d": 1.9
+   },
+   {
+    "src": "img/oq-borilar-2026-1.jpg",
+    "top": "Oq bo'rilar 2026 — 200 000 so'm",
+    "small": "«Белые волки» — 200 000 сум",
+    "d": 2.0
+   }
+  ]
+ },
+ {
+  "id": "h04-17-dost-10",
+  "end": "Taklif havolasi — botda:",
+  "clips": [
+   {
+    "src": "img/liverpool-soat-1.jpg",
+    "top": "Do'stingizni taklif qiling",
+    "bot": "Ikkalangizga 10% chegirma!",
+    "small": "Пригласите друга — обоим скидка 10%",
+    "d": 3.0
+   },
+   {
+    "src": "img/real-madrid-soat-1.jpg",
+    "top": "Botda «Chegirma olish» ni bosing",
+    "small": "Нажмите «Получить скидку»",
+    "d": 2.0
+   },
+   {
+    "src": "img/barselona-soat-2.jpg",
+    "top": "Havolani do'stingizga yuboring",
+    "small": "Отправьте ссылку другу",
+    "d": 1.9
+   }
+  ]
+ },
+ {
+  "id": "h04-18-islomiy",
+  "end": "Buyurtma bot:",
+  "clips": [
+   {
+    "src": "img/islomiy-soat-1.jpg",
+    "top": "Mehmonxonangizga nafis naqsh",
+    "bot": "Islomiy naqshli soat",
+    "small": "Часы с исламским орнаментом",
+    "d": 3.0
+   },
+   {
+    "src": "img/hilol-chiroq-1.jpg",
+    "top": "Hilol chiroq bilan juft",
+    "small": "В паре со светильником",
+    "d": 2.2
+   }
+  ]
+ },
+ {
+  "id": "h04-19-ronaldo-barsa",
+  "end": "Jamoangizni botga yozing:",
+  "clips": [
+   {
+    "src": "img/ronaldo-soat-2.jpg",
+    "top": "Abadiy bahs: Ronaldo yoki Barsa?",
+    "bot": "Izohda jang",
+    "small": "Вечный спор: Роналду или Барса?",
+    "d": 3.0
+   },
+   {
+    "src": "img/ronaldo-soat-1.jpg",
+    "top": "CR7 jamoasi — 149 000",
+    "small": "Команда CR7 — 149 000",
+    "d": 1.9
+   },
+   {
+    "src": "img/barselona-soat-1.jpg",
+    "top": "Barsa jamoasi — 150 000",
+    "small": "Команда Барсы — 150 000",
+    "d": 1.9
+   }
+  ]
+ },
+ {
+  "id": "h04-20-qaysi-qimmat",
+  "end": "Narxlar — botda:",
+  "clips": [
+   {
+    "src": "img/man-united-soat-1.jpg",
+    "top": "Qaysi biri qimmatroq? A yoki B",
+    "bot": "Taxmin qiling",
+    "small": "Какие дороже? A или B",
+    "d": 3.0
+   },
+   {
+    "src": "img/man-united-soat-1.jpg",
+    "top": "A — Man United",
+    "small": "A — МЮ",
+    "d": 1.6
+   },
+   {
+    "src": "img/oq-borilar-2026-1.jpg",
+    "top": "B — Oq bo'rilar 2026",
+    "small": "B — «Белые волки»",
+    "d": 1.6
+   },
+   {
+    "src": "img/oq-borilar-2026-1.jpg",
+    "top": "Javob: B — 200 000, A — 99 000",
+    "small": "B — 200 000, A — 99 000 сум",
+    "d": 2.3
+   }
+  ]
+ },
+ {
+  "id": "h04-21-esda-qoladi",
+  "end": "Sovg'ani botda tanlang:",
+  "clips": [
+   {
+    "src": "img/tufli-soat-1.jpg",
+    "top": "Gul 3 kunda so'liydi. Soat — yillab turadi",
+    "bot": "",
+    "small": "Цветы завянут, часы — останутся",
+    "d": 3.2
+   },
+   {
+    "src": "img/real-madrid-soat-2.jpg",
+    "top": "Har safar vaqtga qaraganda sizni eslashadi",
+    "small": "Будут вспоминать вас",
+    "d": 2.3
+   },
+   {
+    "src": "img/liverpool-soat-1.jpg",
+    "top": "Yangi yil sovg'asi — 2–3 kunda tayyor",
+    "small": "Подарок на НГ — за 2–3 дня",
+    "d": 2.1
+   }
+  ]
+ }
+]

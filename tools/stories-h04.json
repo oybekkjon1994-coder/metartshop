@@ -1,0 +1,92 @@
+[
+ {
+  "id": "k28-elclasico",
+  "src": "img/real-madrid-soat-2.jpg",
+  "title": "El Clasico uyingizda",
+  "price": "150 000 so‘m",
+  "sub": "Real Madrid yoki Barselona · Часы «Реал» / «Барса»",
+  "size": 112
+ },
+ {
+  "id": "k29-manu99",
+  "src": "ig/src/d5049066.jpg",
+  "title": "Man United",
+  "price": "99 000 so‘m",
+  "sub": "Eng arzon klub soatimiz · Часы «МЮ»"
+ },
+ {
+  "id": "k30-gerb-konst",
+  "src": "img/gerb-soat-1.jpg",
+  "title": "Konstitutsiya kuni muborak!",
+  "sub": "8-dekabr · С Днём Конституции!",
+  "size": 104
+ },
+ {
+  "id": "k31-oqborilar",
+  "src": "img/oq-borilar-2026-1.jpg",
+  "title": "Oq bo‘rilar",
+  "price": "200 000 so‘m",
+  "sub": "2026 · terma jamoa muxlisiga · «Белые волки»",
+  "size": 124
+ },
+ {
+  "id": "k32-itidish",
+  "src": "img/ismli-idish-1.jpg",
+  "title": "Kuchugingiz ismi bilan",
+  "sub": "Metall idish stendi · Подставка с именем",
+  "size": 108
+ },
+ {
+  "id": "k33-islomiy",
+  "src": "img/islomiy-soat-1.jpg",
+  "title": "Islomiy naqshli soat",
+  "sub": "Mehmonxona uchun · Часы с орнаментом",
+  "size": 108
+ },
+ {
+  "id": "k34-ronaldo",
+  "src": "img/ronaldo-soat-1.jpg",
+  "title": "CR7 soati",
+  "price": "149 000 so‘m",
+  "sub": "Ronaldo muxlisiga · Часы «Роналду»",
+  "size": 124
+ },
+ {
+  "id": "k35-barca",
+  "src": "ig/src/672cc789.jpg",
+  "title": "Barselona",
+  "price": "150 000 so‘m",
+  "sub": "6 xil rangda · Часы «Барселона»",
+  "size": 124
+ },
+ {
+  "id": "k36-cta-logo",
+  "src": "ig/src/51662a62.jpg",
+  "white": true,
+  "title": "Logotipingizni botga yuboring — soatingizni darhol ko‘ring",
+  "sub": "Отправьте логотип боту — увидите часы сразу",
+  "size": 84
+ },
+ {
+  "id": "k37-cta-xona",
+  "src": "img/arsenal-soat-2.jpg",
+  "title": "Xonangizga qo‘yib ko‘ring",
+  "sub": "Xona rasmini botga yuboring · Примерьте на свою стену",
+  "size": 108
+ },
+ {
+  "id": "k38-cta-yangiyil",
+  "src": "img/liverpool-soat-1.jpg",
+  "title": "Yangi yilgacha 4 hafta — bugun buyurtma qabul qilamiz",
+  "sub": "2–3 kunda tayyor · Принимаем заказы к НГ",
+  "size": 84
+ },
+ {
+  "id": "k39-chelsea",
+  "src": "ig/src/a6a6de1d.jpg",
+  "title": "Chelsea",
+  "price": "150 000 so‘m",
+  "sub": "Ko‘klar muxlisiga · Часы «Челси»",
+  "size": 124
+ }
+]
