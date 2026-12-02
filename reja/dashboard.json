@@ -1,16 +1,19 @@
 {
- "updated": "2026-12-02 02:27",
+ "updated": "2026-12-02 22:33",
  "dollar": {
   "rate": 12022,
   "diff": -7,
   "manba": "CBU"
  },
  "obhavo": {
-  "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+  "temp": 6,
+  "desc": "To'liq bulutli",
+  "hi": 12,
+  "lo": 6
  },
  "instagram": {
   "username": "metart_shop",
-  "followers": 6066,
+  "followers": 6058,
   "media_count": 163,
   "posts": [
    {
