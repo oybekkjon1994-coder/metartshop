@@ -1,19 +1,16 @@
 {
- "updated": "2026-12-02 22:33",
+ "updated": "2026-12-04 00:38",
  "dollar": {
-  "rate": 12022,
-  "diff": -7,
+  "rate": 12057,
+  "diff": 11,
   "manba": "CBU"
  },
  "obhavo": {
-  "temp": 6,
-  "desc": "To'liq bulutli",
-  "hi": 12,
-  "lo": 6
+  "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
  },
  "instagram": {
   "username": "metart_shop",
-  "followers": 6058,
+  "followers": 6056,
   "media_count": 163,
   "posts": [
    {
@@ -67,41 +64,84 @@
   ]
  },
  "kecha_chiqdi": 0,
- "bugun_postlar": [],
+ "bugun_postlar": [
+  {
+   "id": "h04-story-12-04-09",
+   "at": "2026-12-04T09:00",
+   "type": "STORY",
+   "status": ""
+  },
+  {
+   "id": "h04-04-el-clasico",
+   "at": "2026-12-04T10:00",
+   "type": "REEL",
+   "status": ""
+  },
+  {
+   "id": "h04-story-12-04-12",
+   "at": "2026-12-04T12:00",
+   "type": "STORY",
+   "status": ""
+  },
+  {
+   "id": "h04-05-dxf-darhol",
+   "at": "2026-12-04T14:00",
+   "type": "REEL",
+   "status": ""
+  },
+  {
+   "id": "h04-story-12-04-16",
+   "at": "2026-12-04T16:00",
+   "type": "STORY",
+   "status": ""
+  },
+  {
+   "id": "h04-06-manu-100dan-arzon",
+   "at": "2026-12-04T18:00",
+   "type": "REEL",
+   "status": ""
+  },
+  {
+   "id": "h04-story-12-04-20",
+   "at": "2026-12-04T20:00",
+   "type": "STORY",
+   "status": ""
+  }
+ ],
  "keyingi_postlar": [
   {
-   "id": "h04-story-12-03-09",
-   "at": "2026-12-03T09:00",
+   "id": "h04-story-12-04-09",
+   "at": "2026-12-04T09:00",
    "type": "STORY",
    "status": ""
   },
   {
-   "id": "h04-01-yangi-yil",
-   "at": "2026-12-03T10:00",
+   "id": "h04-04-el-clasico",
+   "at": "2026-12-04T10:00",
    "type": "REEL",
    "status": ""
   },
   {
-   "id": "h04-story-12-03-12",
-   "at": "2026-12-03T12:00",
+   "id": "h04-story-12-04-12",
+   "at": "2026-12-04T12:00",
    "type": "STORY",
    "status": ""
   },
   {
-   "id": "h04-02-bot-60s",
-   "at": "2026-12-03T14:00",
+   "id": "h04-05-dxf-darhol",
+   "at": "2026-12-04T14:00",
    "type": "REEL",
    "status": ""
   },
   {
-   "id": "h04-story-12-03-16",
-   "at": "2026-12-03T16:00",
+   "id": "h04-story-12-04-16",
+   "at": "2026-12-04T16:00",
    "type": "STORY",
    "status": ""
   },
   {
-   "id": "h04-03-liverpool-rang",
-   "at": "2026-12-03T18:00",
+   "id": "h04-06-manu-100dan-arzon",
+   "at": "2026-12-04T18:00",
    "type": "REEL",
    "status": ""
   }
