@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-04 15:19",
+ "updated": "2026-12-05 00:46",
  "dollar": {
-  "rate": 12057,
-  "diff": 11,
+  "rate": 12084,
+  "diff": 27,
   "manba": "CBU"
  },
  "obhavo": {
-  "temp": 0,
-  "desc": "Qor",
-  "hi": 1,
+  "temp": -1,
+  "desc": "To'liq bulutli",
+  "hi": 0,
   "lo": -2
  },
  "instagram": {
   "username": "metart_shop",
-  "followers": 6055,
+  "followers": 6056,
   "media_count": 164,
   "posts": [
    {
     "caption": "📐 DXF yuboring — lazer kesish narxi darh",
-    "like": 0,
+    "like": 1,
     "comment": 0,
     "type": "VIDEO",
     "link": "https://www.instagram.com/reel/Dghav5Ahugp/",
@@ -66,70 +66,8 @@
    }
   ]
  },
- "kecha_chiqdi": 0,
+ "kecha_chiqdi": 2,
  "bugun_postlar": [
-  {
-   "id": "h04-story-12-04-09",
-   "at": "2026-12-04T09:00",
-   "type": "STORY",
-   "status": "o'tkazildi"
-  },
-  {
-   "id": "h04-04-el-clasico",
-   "at": "2026-12-04T10:00",
-   "type": "REEL",
-   "status": "o'tkazildi"
-  },
-  {
-   "id": "h04-story-12-04-12",
-   "at": "2026-12-04T12:00",
-   "type": "STORY",
-   "status": "chiqdi"
-  },
-  {
-   "id": "h04-05-dxf-darhol",
-   "at": "2026-12-04T14:00",
-   "type": "REEL",
-   "status": "chiqdi"
-  },
-  {
-   "id": "h04-story-12-04-16",
-   "at": "2026-12-04T16:00",
-   "type": "STORY",
-   "status": ""
-  },
-  {
-   "id": "h04-06-manu-100dan-arzon",
-   "at": "2026-12-04T18:00",
-   "type": "REEL",
-   "status": ""
-  },
-  {
-   "id": "h04-story-12-04-20",
-   "at": "2026-12-04T20:00",
-   "type": "STORY",
-   "status": ""
-  }
- ],
- "keyingi_postlar": [
-  {
-   "id": "h04-story-12-04-16",
-   "at": "2026-12-04T16:00",
-   "type": "STORY",
-   "status": ""
-  },
-  {
-   "id": "h04-06-manu-100dan-arzon",
-   "at": "2026-12-04T18:00",
-   "type": "REEL",
-   "status": ""
-  },
-  {
-   "id": "h04-story-12-04-20",
-   "at": "2026-12-04T20:00",
-   "type": "STORY",
-   "status": ""
-  },
   {
    "id": "h04-story-12-05-09",
    "at": "2026-12-05T09:00",
@@ -146,6 +84,68 @@
    "id": "h04-story-12-05-12",
    "at": "2026-12-05T12:00",
    "type": "STORY",
+   "status": ""
+  },
+  {
+   "id": "h04-08-ofis-devor",
+   "at": "2026-12-05T14:00",
+   "type": "REEL",
+   "status": ""
+  },
+  {
+   "id": "h04-story-12-05-16",
+   "at": "2026-12-05T16:00",
+   "type": "STORY",
+   "status": ""
+  },
+  {
+   "id": "h04-09-kuchuk",
+   "at": "2026-12-05T18:00",
+   "type": "REEL",
+   "status": ""
+  },
+  {
+   "id": "h04-story-12-05-20",
+   "at": "2026-12-05T20:00",
+   "type": "STORY",
+   "status": ""
+  }
+ ],
+ "keyingi_postlar": [
+  {
+   "id": "h04-story-12-05-09",
+   "at": "2026-12-05T09:00",
+   "type": "STORY",
+   "status": ""
+  },
+  {
+   "id": "h04-07-real-test",
+   "at": "2026-12-05T10:00",
+   "type": "REEL",
+   "status": ""
+  },
+  {
+   "id": "h04-story-12-05-12",
+   "at": "2026-12-05T12:00",
+   "type": "STORY",
+   "status": ""
+  },
+  {
+   "id": "h04-08-ofis-devor",
+   "at": "2026-12-05T14:00",
+   "type": "REEL",
+   "status": ""
+  },
+  {
+   "id": "h04-story-12-05-16",
+   "at": "2026-12-05T16:00",
+   "type": "STORY",
+   "status": ""
+  },
+  {
+   "id": "h04-09-kuchuk",
+   "at": "2026-12-05T18:00",
+   "type": "REEL",
    "status": ""
   }
  ]
