@@ -1,21 +1,29 @@
 {
- "updated": "2026-12-05 07:31",
+ "updated": "2026-12-05 17:12",
  "dollar": {
   "rate": 12084,
   "diff": 27,
   "manba": "CBU"
  },
  "obhavo": {
-  "temp": -2,
+  "temp": 0,
   "desc": "Qor",
   "hi": 0,
   "lo": -2
  },
  "instagram": {
   "username": "metart_shop",
-  "followers": 6056,
-  "media_count": 164,
+  "followers": 6054,
+  "media_count": 165,
   "posts": [
+   {
+    "caption": "🏢 Ofisingiz devori bo'sh turibdimi?",
+    "like": 0,
+    "comment": 0,
+    "type": "VIDEO",
+    "link": "https://www.instagram.com/reel/Dgj8peiMrZl/",
+    "ts": "2026-12-05"
+   },
    {
     "caption": "📐 DXF yuboring — lazer kesish narxi darh",
     "like": 1,
@@ -55,14 +63,6 @@
     "type": "VIDEO",
     "link": "https://www.instagram.com/reel/DfxXFKoDXE0/",
     "ts": "2026-11-15"
-   },
-   {
-    "caption": "Dalada palov qilasizmi? Unda bu muammola",
-    "like": 2,
-    "comment": 1,
-    "type": "VIDEO",
-    "link": "https://www.instagram.com/reel/DfxH6Blgvkw/",
-    "ts": "2026-11-15"
    }
   ]
  },
@@ -72,25 +72,25 @@
    "id": "h04-story-12-05-09",
    "at": "2026-12-05T09:00",
    "type": "STORY",
-   "status": ""
+   "status": "o'tkazildi"
   },
   {
    "id": "h04-07-real-test",
    "at": "2026-12-05T10:00",
    "type": "REEL",
-   "status": ""
+   "status": "o'tkazildi"
   },
   {
    "id": "h04-story-12-05-12",
    "at": "2026-12-05T12:00",
    "type": "STORY",
-   "status": ""
+   "status": "chiqdi"
   },
   {
    "id": "h04-08-ofis-devor",
    "at": "2026-12-05T14:00",
    "type": "REEL",
-   "status": ""
+   "status": "chiqdi"
   },
   {
    "id": "h04-story-12-05-16",
@@ -113,38 +113,38 @@
  ],
  "keyingi_postlar": [
   {
-   "id": "h04-story-12-05-09",
-   "at": "2026-12-05T09:00",
-   "type": "STORY",
-   "status": ""
-  },
-  {
-   "id": "h04-07-real-test",
-   "at": "2026-12-05T10:00",
-   "type": "REEL",
-   "status": ""
-  },
-  {
-   "id": "h04-story-12-05-12",
-   "at": "2026-12-05T12:00",
-   "type": "STORY",
-   "status": ""
-  },
-  {
-   "id": "h04-08-ofis-devor",
-   "at": "2026-12-05T14:00",
-   "type": "REEL",
-   "status": ""
-  },
-  {
-   "id": "h04-story-12-05-16",
-   "at": "2026-12-05T16:00",
-   "type": "STORY",
-   "status": ""
-  },
-  {
    "id": "h04-09-kuchuk",
    "at": "2026-12-05T18:00",
+   "type": "REEL",
+   "status": ""
+  },
+  {
+   "id": "h04-story-12-05-20",
+   "at": "2026-12-05T20:00",
+   "type": "STORY",
+   "status": ""
+  },
+  {
+   "id": "h04-story-12-06-09",
+   "at": "2026-12-06T09:00",
+   "type": "STORY",
+   "status": ""
+  },
+  {
+   "id": "h04-10-barca-burchak",
+   "at": "2026-12-06T10:00",
+   "type": "REEL",
+   "status": ""
+  },
+  {
+   "id": "h04-story-12-06-12",
+   "at": "2026-12-06T12:00",
+   "type": "STORY",
+   "status": ""
+  },
+  {
+   "id": "h04-11-xonada-sina",
+   "at": "2026-12-06T14:00",
    "type": "REEL",
    "status": ""
   }
