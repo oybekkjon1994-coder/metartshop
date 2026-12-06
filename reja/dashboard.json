@@ -1,24 +1,32 @@
 {
- "updated": "2026-12-06 07:25",
+ "updated": "2026-12-06 17:08",
  "dollar": {
   "rate": 12084,
   "diff": 27,
   "manba": "CBU"
  },
  "obhavo": {
-  "temp": -2,
-  "desc": "To'liq bulutli",
+  "temp": 2,
+  "desc": "Bulutli",
   "hi": 3,
   "lo": -2
  },
  "instagram": {
   "username": "metart_shop",
-  "followers": 6052,
-  "media_count": 165,
+  "followers": 6051,
+  "media_count": 166,
   "posts": [
    {
+    "caption": "🔵🔴 Barsa muxlislari, savol: old tomondan",
+    "like": 5,
+    "comment": 0,
+    "type": "VIDEO",
+    "link": "https://www.instagram.com/reel/DgmXbVhsFOs/",
+    "ts": "2026-12-06"
+   },
+   {
     "caption": "🏢 Ofisingiz devori bo'sh turibdimi?",
-    "like": 1,
+    "like": 2,
     "comment": 0,
     "type": "VIDEO",
     "link": "https://www.instagram.com/reel/Dgj8peiMrZl/",
@@ -26,7 +34,7 @@
    },
    {
     "caption": "📐 DXF yuboring — lazer kesish narxi darh",
-    "like": 1,
+    "like": 2,
     "comment": 0,
     "type": "VIDEO",
     "link": "https://www.instagram.com/reel/Dghav5Ahugp/",
@@ -55,14 +63,6 @@
     "type": "VIDEO",
     "link": "https://www.instagram.com/reel/DfynKd2k3M0/",
     "ts": "2026-11-16"
-   },
-   {
-    "caption": "Ronaldo nega ketdi? Asl sababi videoning",
-    "like": 79,
-    "comment": 8,
-    "type": "VIDEO",
-    "link": "https://www.instagram.com/reel/DfxXFKoDXE0/",
-    "ts": "2026-11-15"
    }
   ]
  },
@@ -72,19 +72,19 @@
    "id": "h04-story-12-06-09",
    "at": "2026-12-06T09:00",
    "type": "STORY",
-   "status": ""
+   "status": "o'tkazildi"
   },
   {
    "id": "h04-10-barca-burchak",
    "at": "2026-12-06T10:00",
    "type": "REEL",
-   "status": ""
+   "status": "chiqdi"
   },
   {
    "id": "h04-story-12-06-12",
    "at": "2026-12-06T12:00",
    "type": "STORY",
-   "status": ""
+   "status": "chiqdi"
   },
   {
    "id": "h04-11-xonada-sina",
@@ -113,38 +113,38 @@
  ],
  "keyingi_postlar": [
   {
-   "id": "h04-story-12-06-09",
-   "at": "2026-12-06T09:00",
-   "type": "STORY",
-   "status": ""
-  },
-  {
-   "id": "h04-10-barca-burchak",
-   "at": "2026-12-06T10:00",
-   "type": "REEL",
-   "status": ""
-  },
-  {
-   "id": "h04-story-12-06-12",
-   "at": "2026-12-06T12:00",
-   "type": "STORY",
-   "status": ""
-  },
-  {
-   "id": "h04-11-xonada-sina",
-   "at": "2026-12-06T14:00",
-   "type": "REEL",
-   "status": ""
-  },
-  {
-   "id": "h04-story-12-06-16",
-   "at": "2026-12-06T16:00",
-   "type": "STORY",
-   "status": ""
-  },
-  {
    "id": "h04-12-uy-tartib",
    "at": "2026-12-06T18:00",
+   "type": "REEL",
+   "status": ""
+  },
+  {
+   "id": "h04-story-12-06-20",
+   "at": "2026-12-06T20:00",
+   "type": "STORY",
+   "status": ""
+  },
+  {
+   "id": "h04-story-12-07-09",
+   "at": "2026-12-07T09:00",
+   "type": "STORY",
+   "status": ""
+  },
+  {
+   "id": "h04-13-150-ming",
+   "at": "2026-12-07T10:00",
+   "type": "REEL",
+   "status": ""
+  },
+  {
+   "id": "h04-story-12-07-12",
+   "at": "2026-12-07T12:00",
+   "type": "STORY",
+   "status": ""
+  },
+  {
+   "id": "h04-14-bugun-buyurtma",
+   "at": "2026-12-07T14:00",
    "type": "REEL",
    "status": ""
   }
