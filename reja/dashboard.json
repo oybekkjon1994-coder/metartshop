@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-06 17:08",
+ "updated": "2026-12-07 01:41",
  "dollar": {
   "rate": 12084,
   "diff": 27,
   "manba": "CBU"
  },
  "obhavo": {
-  "temp": 2,
-  "desc": "Bulutli",
-  "hi": 3,
-  "lo": -2
+  "temp": 0,
+  "desc": "Asosan ochiq",
+  "hi": 5,
+  "lo": -4
  },
  "instagram": {
   "username": "metart_shop",
-  "followers": 6051,
+  "followers": 6045,
   "media_count": 166,
   "posts": [
    {
     "caption": "🔵🔴 Barsa muxlislari, savol: old tomondan",
-    "like": 5,
-    "comment": 0,
+    "like": 9,
+    "comment": 1,
     "type": "VIDEO",
     "link": "https://www.instagram.com/reel/DgmXbVhsFOs/",
     "ts": "2026-12-06"
@@ -66,64 +66,8 @@
    }
   ]
  },
- "kecha_chiqdi": 2,
+ "kecha_chiqdi": 3,
  "bugun_postlar": [
-  {
-   "id": "h04-story-12-06-09",
-   "at": "2026-12-06T09:00",
-   "type": "STORY",
-   "status": "o'tkazildi"
-  },
-  {
-   "id": "h04-10-barca-burchak",
-   "at": "2026-12-06T10:00",
-   "type": "REEL",
-   "status": "chiqdi"
-  },
-  {
-   "id": "h04-story-12-06-12",
-   "at": "2026-12-06T12:00",
-   "type": "STORY",
-   "status": "chiqdi"
-  },
-  {
-   "id": "h04-11-xonada-sina",
-   "at": "2026-12-06T14:00",
-   "type": "REEL",
-   "status": ""
-  },
-  {
-   "id": "h04-story-12-06-16",
-   "at": "2026-12-06T16:00",
-   "type": "STORY",
-   "status": ""
-  },
-  {
-   "id": "h04-12-uy-tartib",
-   "at": "2026-12-06T18:00",
-   "type": "REEL",
-   "status": ""
-  },
-  {
-   "id": "h04-story-12-06-20",
-   "at": "2026-12-06T20:00",
-   "type": "STORY",
-   "status": ""
-  }
- ],
- "keyingi_postlar": [
-  {
-   "id": "h04-12-uy-tartib",
-   "at": "2026-12-06T18:00",
-   "type": "REEL",
-   "status": ""
-  },
-  {
-   "id": "h04-story-12-06-20",
-   "at": "2026-12-06T20:00",
-   "type": "STORY",
-   "status": ""
-  },
   {
    "id": "h04-story-12-07-09",
    "at": "2026-12-07T09:00",
@@ -145,6 +89,62 @@
   {
    "id": "h04-14-bugun-buyurtma",
    "at": "2026-12-07T14:00",
+   "type": "REEL",
+   "status": ""
+  },
+  {
+   "id": "h04-story-12-07-16",
+   "at": "2026-12-07T16:00",
+   "type": "STORY",
+   "status": ""
+  },
+  {
+   "id": "h04-15-london-manchester",
+   "at": "2026-12-07T18:00",
+   "type": "REEL",
+   "status": ""
+  },
+  {
+   "id": "h04-story-12-07-20",
+   "at": "2026-12-07T20:00",
+   "type": "STORY",
+   "status": ""
+  }
+ ],
+ "keyingi_postlar": [
+  {
+   "id": "h04-story-12-07-09",
+   "at": "2026-12-07T09:00",
+   "type": "STORY",
+   "status": ""
+  },
+  {
+   "id": "h04-13-150-ming",
+   "at": "2026-12-07T10:00",
+   "type": "REEL",
+   "status": ""
+  },
+  {
+   "id": "h04-story-12-07-12",
+   "at": "2026-12-07T12:00",
+   "type": "STORY",
+   "status": ""
+  },
+  {
+   "id": "h04-14-bugun-buyurtma",
+   "at": "2026-12-07T14:00",
+   "type": "REEL",
+   "status": ""
+  },
+  {
+   "id": "h04-story-12-07-16",
+   "at": "2026-12-07T16:00",
+   "type": "STORY",
+   "status": ""
+  },
+  {
+   "id": "h04-15-london-manchester",
+   "at": "2026-12-07T18:00",
    "type": "REEL",
    "status": ""
   }
