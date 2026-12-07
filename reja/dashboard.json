@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 07:39",
+ "updated": "2026-12-07 18:45",
  "dollar": {
   "rate": 12084,
   "diff": 27,
@@ -7,9 +7,9 @@
  },
  "obhavo": {
   "temp": -2,
-  "desc": "To'liq bulutli",
-  "hi": 6,
-  "lo": -5
+  "desc": "Ochiq",
+  "hi": 5,
+  "lo": -4
  },
  "instagram": {
   "username": "metart_shop",
@@ -18,7 +18,7 @@
   "posts": [
    {
     "caption": "🔵🔴 Barsa muxlislari, savol: old tomondan",
-    "like": 10,
+    "like": 11,
     "comment": 1,
     "type": "VIDEO",
     "link": "https://www.instagram.com/reel/DgmXbVhsFOs/",
@@ -72,7 +72,7 @@
    "id": "h04-story-12-07-09",
    "at": "2026-12-07T09:00",
    "type": "STORY",
-   "status": ""
+   "status": "chiqdi"
   },
   {
    "id": "h04-13-150-ming",
@@ -113,39 +113,39 @@
  ],
  "keyingi_postlar": [
   {
-   "id": "h04-story-12-07-09",
-   "at": "2026-12-07T09:00",
+   "id": "h04-story-12-07-20",
+   "at": "2026-12-07T20:00",
    "type": "STORY",
    "status": ""
   },
   {
-   "id": "h04-13-150-ming",
-   "at": "2026-12-07T10:00",
-   "type": "REEL",
-   "status": ""
-  },
-  {
-   "id": "h04-story-12-07-12",
-   "at": "2026-12-07T12:00",
+   "id": "h04-story-12-08-09",
+   "at": "2026-12-08T09:00",
    "type": "STORY",
    "status": ""
   },
   {
-   "id": "h04-14-bugun-buyurtma",
-   "at": "2026-12-07T14:00",
+   "id": "h04-16-konstitutsiya",
+   "at": "2026-12-08T10:00",
    "type": "REEL",
    "status": ""
   },
   {
-   "id": "h04-story-12-07-16",
-   "at": "2026-12-07T16:00",
+   "id": "h04-story-12-08-12",
+   "at": "2026-12-08T12:00",
    "type": "STORY",
    "status": ""
   },
   {
-   "id": "h04-15-london-manchester",
-   "at": "2026-12-07T18:00",
+   "id": "h04-17-dost-10",
+   "at": "2026-12-08T14:00",
    "type": "REEL",
+   "status": ""
+  },
+  {
+   "id": "h04-story-12-08-16",
+   "at": "2026-12-08T16:00",
+   "type": "STORY",
    "status": ""
   }
  ]
