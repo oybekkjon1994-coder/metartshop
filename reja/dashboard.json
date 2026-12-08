@@ -1,21 +1,29 @@
 {
- "updated": "2026-12-07 18:45",
+ "updated": "2026-12-08 08:37",
  "dollar": {
-  "rate": 12084,
-  "diff": 27,
+  "rate": 12102,
+  "diff": 17,
   "manba": "CBU"
  },
  "obhavo": {
-  "temp": -2,
+  "temp": -3,
   "desc": "Ochiq",
-  "hi": 5,
+  "hi": 3,
   "lo": -4
  },
  "instagram": {
   "username": "metart_shop",
-  "followers": 6044,
-  "media_count": 166,
+  "followers": 6043,
+  "media_count": 167,
   "posts": [
+   {
+    "caption": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 London yoki Manchester? Izohga y",
+    "like": 4,
+    "comment": 1,
+    "type": "VIDEO",
+    "link": "https://www.instagram.com/reel/DgppOYZB60h/",
+    "ts": "2026-12-07"
+   },
    {
     "caption": "🔵🔴 Barsa muxlislari, savol: old tomondan",
     "like": 11,
@@ -55,69 +63,11 @@
     "type": "VIDEO",
     "link": "https://www.instagram.com/reel/DfzehSdnPE0/",
     "ts": "2026-11-16"
-   },
-   {
-    "caption": "Navbat Realga keldi! 👑 Lazer tojni ham m",
-    "like": 20,
-    "comment": 75,
-    "type": "VIDEO",
-    "link": "https://www.instagram.com/reel/DfynKd2k3M0/",
-    "ts": "2026-11-16"
    }
   ]
  },
  "kecha_chiqdi": 3,
  "bugun_postlar": [
-  {
-   "id": "h04-story-12-07-09",
-   "at": "2026-12-07T09:00",
-   "type": "STORY",
-   "status": "chiqdi"
-  },
-  {
-   "id": "h04-13-150-ming",
-   "at": "2026-12-07T10:00",
-   "type": "REEL",
-   "status": ""
-  },
-  {
-   "id": "h04-story-12-07-12",
-   "at": "2026-12-07T12:00",
-   "type": "STORY",
-   "status": ""
-  },
-  {
-   "id": "h04-14-bugun-buyurtma",
-   "at": "2026-12-07T14:00",
-   "type": "REEL",
-   "status": ""
-  },
-  {
-   "id": "h04-story-12-07-16",
-   "at": "2026-12-07T16:00",
-   "type": "STORY",
-   "status": ""
-  },
-  {
-   "id": "h04-15-london-manchester",
-   "at": "2026-12-07T18:00",
-   "type": "REEL",
-   "status": ""
-  },
-  {
-   "id": "h04-story-12-07-20",
-   "at": "2026-12-07T20:00",
-   "type": "STORY",
-   "status": ""
-  }
- ],
- "keyingi_postlar": [
-  {
-   "id": "h04-story-12-07-20",
-   "at": "2026-12-07T20:00",
-   "type": "STORY",
-   "status": ""
-  },
   {
    "id": "h04-story-12-08-09",
    "at": "2026-12-08T09:00",
@@ -146,6 +96,56 @@
    "id": "h04-story-12-08-16",
    "at": "2026-12-08T16:00",
    "type": "STORY",
+   "status": ""
+  },
+  {
+   "id": "h04-18-islomiy",
+   "at": "2026-12-08T18:00",
+   "type": "REEL",
+   "status": ""
+  },
+  {
+   "id": "h04-story-12-08-20",
+   "at": "2026-12-08T20:00",
+   "type": "STORY",
+   "status": ""
+  }
+ ],
+ "keyingi_postlar": [
+  {
+   "id": "h04-story-12-08-09",
+   "at": "2026-12-08T09:00",
+   "type": "STORY",
+   "status": ""
+  },
+  {
+   "id": "h04-16-konstitutsiya",
+   "at": "2026-12-08T10:00",
+   "type": "REEL",
+   "status": ""
+  },
+  {
+   "id": "h04-story-12-08-12",
+   "at": "2026-12-08T12:00",
+   "type": "STORY",
+   "status": ""
+  },
+  {
+   "id": "h04-17-dost-10",
+   "at": "2026-12-08T14:00",
+   "type": "REEL",
+   "status": ""
+  },
+  {
+   "id": "h04-story-12-08-16",
+   "at": "2026-12-08T16:00",
+   "type": "STORY",
+   "status": ""
+  },
+  {
+   "id": "h04-18-islomiy",
+   "at": "2026-12-08T18:00",
+   "type": "REEL",
    "status": ""
   }
  ]
