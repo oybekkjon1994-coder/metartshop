@@ -1,24 +1,32 @@
 {
- "updated": "2026-12-09 06:55",
+ "updated": "2026-12-09 20:02",
  "dollar": {
   "rate": 12102,
   "diff": 17,
   "manba": "CBU"
  },
  "obhavo": {
-  "temp": 2,
+  "temp": 4,
   "desc": "To'liq bulutli",
-  "hi": 9,
+  "hi": 10,
   "lo": 0
  },
  "instagram": {
   "username": "metart_shop",
-  "followers": 6044,
-  "media_count": 168,
+  "followers": 6041,
+  "media_count": 169,
   "posts": [
    {
+    "caption": "🌹 Gul 3 kunda so'liydi. Soat — yillab tu",
+    "like": 1,
+    "comment": 0,
+    "type": "VIDEO",
+    "link": "https://www.instagram.com/reel/DguoxabunUy/",
+    "ts": "2026-12-09"
+   },
+   {
     "caption": "🕌 Mehmonxonangizga nafis naqsh: islomiy ",
-    "like": 2,
+    "like": 3,
     "comment": 0,
     "type": "VIDEO",
     "link": "https://www.instagram.com/reel/DgsRD2GT45Y/",
@@ -55,14 +63,6 @@
     "type": "VIDEO",
     "link": "https://www.instagram.com/reel/Dghav5Ahugp/",
     "ts": "2026-12-04"
-   },
-   {
-    "caption": "Chiroq o'chdi... lekin natija chiqdi! 🔥 ",
-    "like": 24,
-    "comment": 70,
-    "type": "VIDEO",
-    "link": "https://www.instagram.com/reel/Df1MBgyj-EE/",
-    "ts": "2026-11-17"
    }
   ]
  },
@@ -72,37 +72,37 @@
    "id": "h04-story-12-09-09",
    "at": "2026-12-09T09:00",
    "type": "STORY",
-   "status": ""
+   "status": "o'tkazildi"
   },
   {
    "id": "h04-19-ronaldo-barsa",
    "at": "2026-12-09T10:00",
    "type": "REEL",
-   "status": ""
+   "status": "o'tkazildi"
   },
   {
    "id": "h04-story-12-09-12",
    "at": "2026-12-09T12:00",
    "type": "STORY",
-   "status": ""
+   "status": "o'tkazildi"
   },
   {
    "id": "h04-20-qaysi-qimmat",
    "at": "2026-12-09T14:00",
    "type": "REEL",
-   "status": ""
+   "status": "o'tkazildi"
   },
   {
    "id": "h04-story-12-09-16",
    "at": "2026-12-09T16:00",
    "type": "STORY",
-   "status": ""
+   "status": "chiqdi"
   },
   {
    "id": "h04-21-esda-qoladi",
    "at": "2026-12-09T18:00",
    "type": "REEL",
-   "status": ""
+   "status": "chiqdi"
   },
   {
    "id": "h04-story-12-09-20",
@@ -111,42 +111,5 @@
    "status": ""
   }
  ],
- "keyingi_postlar": [
-  {
-   "id": "h04-story-12-09-09",
-   "at": "2026-12-09T09:00",
-   "type": "STORY",
-   "status": ""
-  },
-  {
-   "id": "h04-19-ronaldo-barsa",
-   "at": "2026-12-09T10:00",
-   "type": "REEL",
-   "status": ""
-  },
-  {
-   "id": "h04-story-12-09-12",
-   "at": "2026-12-09T12:00",
-   "type": "STORY",
-   "status": ""
-  },
-  {
-   "id": "h04-20-qaysi-qimmat",
-   "at": "2026-12-09T14:00",
-   "type": "REEL",
-   "status": ""
-  },
-  {
-   "id": "h04-story-12-09-16",
-   "at": "2026-12-09T16:00",
-   "type": "STORY",
-   "status": ""
-  },
-  {
-   "id": "h04-21-esda-qoladi",
-   "at": "2026-12-09T18:00",
-   "type": "REEL",
-   "status": ""
-  }
- ]
+ "keyingi_postlar": []
 }
