@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-10 10:48",
+ "updated": "2026-12-11 04:00",
  "dollar": {
-  "rate": 12121,
-  "diff": 19,
+  "rate": 12148,
+  "diff": 26,
   "manba": "CBU"
  },
  "obhavo": {
-  "temp": 5,
-  "desc": "Yomg'ir",
-  "hi": 5,
-  "lo": 3
+  "temp": 4,
+  "desc": "Mayda yomg'ir",
+  "hi": 7,
+  "lo": 0
  },
  "instagram": {
   "username": "metart_shop",
-  "followers": 6040,
+  "followers": 6038,
   "media_count": 169,
   "posts": [
    {
     "caption": "🌹 Gul 3 kunda so'liydi. Soat — yillab tu",
-    "like": 1,
+    "like": 2,
     "comment": 0,
     "type": "VIDEO",
     "link": "https://www.instagram.com/reel/DguoxabunUy/",
@@ -66,7 +66,7 @@
    }
   ]
  },
- "kecha_chiqdi": 2,
+ "kecha_chiqdi": 0,
  "bugun_postlar": [],
  "keyingi_postlar": []
 }
