@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-09 20:02",
+ "updated": "2026-12-10 10:48",
  "dollar": {
-  "rate": 12102,
-  "diff": 17,
+  "rate": 12121,
+  "diff": 19,
   "manba": "CBU"
  },
  "obhavo": {
-  "temp": 4,
-  "desc": "To'liq bulutli",
-  "hi": 10,
-  "lo": 0
+  "temp": 5,
+  "desc": "Yomg'ir",
+  "hi": 5,
+  "lo": 3
  },
  "instagram": {
   "username": "metart_shop",
-  "followers": 6041,
+  "followers": 6040,
   "media_count": 169,
   "posts": [
    {
@@ -50,7 +50,7 @@
    },
    {
     "caption": "🏢 Ofisingiz devori bo'sh turibdimi?",
-    "like": 2,
+    "like": 3,
     "comment": 0,
     "type": "VIDEO",
     "link": "https://www.instagram.com/reel/Dgj8peiMrZl/",
@@ -66,50 +66,7 @@
    }
   ]
  },
- "kecha_chiqdi": 3,
- "bugun_postlar": [
-  {
-   "id": "h04-story-12-09-09",
-   "at": "2026-12-09T09:00",
-   "type": "STORY",
-   "status": "o'tkazildi"
-  },
-  {
-   "id": "h04-19-ronaldo-barsa",
-   "at": "2026-12-09T10:00",
-   "type": "REEL",
-   "status": "o'tkazildi"
-  },
-  {
-   "id": "h04-story-12-09-12",
-   "at": "2026-12-09T12:00",
-   "type": "STORY",
-   "status": "o'tkazildi"
-  },
-  {
-   "id": "h04-20-qaysi-qimmat",
-   "at": "2026-12-09T14:00",
-   "type": "REEL",
-   "status": "o'tkazildi"
-  },
-  {
-   "id": "h04-story-12-09-16",
-   "at": "2026-12-09T16:00",
-   "type": "STORY",
-   "status": "chiqdi"
-  },
-  {
-   "id": "h04-21-esda-qoladi",
-   "at": "2026-12-09T18:00",
-   "type": "REEL",
-   "status": "chiqdi"
-  },
-  {
-   "id": "h04-story-12-09-20",
-   "at": "2026-12-09T20:00",
-   "type": "STORY",
-   "status": ""
-  }
- ],
+ "kecha_chiqdi": 2,
+ "bugun_postlar": [],
  "keyingi_postlar": []
 }
