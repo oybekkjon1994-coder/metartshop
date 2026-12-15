@@ -1,0 +1,552 @@
+{
+ "voice": "uz-UZ-SardorNeural",
+ "rate": "+15%",
+ "items": [
+  {
+   "video": "reels/h05-01-2-hafta.mp4",
+   "out": "reels/h05-01-2-hafta-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Yangi yilga ikki hafta qoldi. Sovg'a tayyormi?"
+    ],
+    [
+     3.15,
+     "Yana paypoq olasizmi?"
+    ],
+    [
+     5.05,
+     "Undan ko'ra Ronaldo bering!"
+    ],
+    [
+     7.25,
+     "Bu yillab devorda turadi."
+    ],
+    [
+     9.15,
+     "Buyurtma uchun Telegramdagi Metart shop botiga yozing!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h05-02-logo-telefonda.mp4",
+   "out": "reels/h05-02-logo-telefonda-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Logotipingiz telefonda yotibdimi?"
+    ],
+    [
+     3.15,
+     "Keling, devorga chiqaramiz!"
+    ],
+    [
+     4.95,
+     "Salonga ham, do'konga ham bo'ladi."
+    ],
+    [
+     6.85,
+     "Botga rasm yuborasiz, xolos."
+    ],
+    [
+     8.75,
+     "Telegramda Metart shop botini oching!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h05-03-real-kun-tun.mp4",
+   "out": "reels/h05-03-real-kun-tun-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Realchi do'stingizga nima olishni bilmayapsizmi?"
+    ],
+    [
+     3.15,
+     "Oq rangi — klassika."
+    ],
+    [
+     4.75,
+     "Qorasi — jiddiy odamga."
+    ],
+    [
+     6.55,
+     "Narxi bir yuz ellik ming so'm."
+    ],
+    [
+     8.45,
+     "Realni Metart shop botidan oling!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h05-04-devor-bosh.mp4",
+   "out": "reels/h05-04-devor-bosh-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Televizor tepasi nega bo'sh turibdi?"
+    ],
+    [
+     3.15,
+     "Xonangizni rasmga oling."
+    ],
+    [
+     4.95,
+     "Botga yuboring."
+    ],
+    [
+     6.55,
+     "Soatni o'z devoringizda ko'rasiz!"
+    ],
+    [
+     8.55,
+     "Metart shop botida sinab ko'ring!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h05-05-dxf-kutish.mp4",
+   "out": "reels/h05-05-dxf-kutish-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Lazer narxini kun bo'yi kutyapsizmi?"
+    ],
+    [
+     3.15,
+     "Faylni botga tashlang."
+    ],
+    [
+     4.95,
+     "Narx darhol chiqadi."
+    ],
+    [
+     6.55,
+     "Bir metri uch yarim ming so'mdan!"
+    ],
+    [
+     8.75,
+     "Faylingizni Metart shop botiga yuboring!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h05-06-barca-xona.mp4",
+   "out": "reels/h05-06-barca-xona-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Xonada hali ham plakat osilganmi?"
+    ],
+    [
+     3.15,
+     "Plakat yirtiladi."
+    ],
+    [
+     4.75,
+     "Metall yirtilmaydi!"
+    ],
+    [
+     6.45,
+     "Barselona soati — bir yuz ellik ming."
+    ],
+    [
+     8.65,
+     "Buyurtma uchun Telegramdagi Metart shop botiga yozing!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h05-07-mushuk-idish.mp4",
+   "out": "reels/h05-07-mushuk-idish-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Idish yana oshxonani kezib yuribdimi?"
+    ],
+    [
+     3.15,
+     "Metall stend joyida turadi."
+    ],
+    [
+     4.85,
+     "Ismini ham yozib beramiz."
+    ],
+    [
+     6.65,
+     "Itingiz rahmat deydi. Vovullab!"
+    ],
+    [
+     8.85,
+     "Buyurtma uchun Telegramdagi Metart shop botiga yozing!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h05-08-usta-belgi.mp4",
+   "out": "reels/h05-08-usta-belgi-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Mijoz servisingiz nomini eslaydimi?"
+    ],
+    [
+     3.15,
+     "Soatga qaraydi, nomingizni o'qiydi."
+    ],
+    [
+     5.25,
+     "Salonlarga ham yasaymiz."
+    ],
+    [
+     7.05,
+     "Logotipni botga yuboring."
+    ],
+    [
+     8.85,
+     "Metart shop botida ko'rinishini ko'ring!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h05-09-chelsea-kok.mp4",
+   "out": "reels/h05-09-chelsea-kok-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Chelsi muxlisiga sovg'a topolmadingizmi?"
+    ],
+    [
+     3.15,
+     "Mana: ko'k va metalldan."
+    ],
+    [
+     4.95,
+     "Qo'lda mana shunday turadi."
+    ],
+    [
+     6.55,
+     "O'yinga ham kech qolmaydi!"
+    ],
+    [
+     8.55,
+     "Buyurtma uchun Telegramdagi Metart shop botiga yozing!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h05-10-real-barsa-aka.mp4",
+   "out": "reels/h05-10-real-barsa-aka-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Akangiz Realchi, siz Barsachimisiz?"
+    ],
+    [
+     3.15,
+     "Bu devor sizniki."
+    ],
+    [
+     4.75,
+     "Narigisi akangizniki."
+    ],
+    [
+     6.45,
+     "Har biri bir yuz ellik ming. Tinchlik bebaho!"
+    ],
+    [
+     8.65,
+     "Buyurtma uchun Telegramdagi Metart shop botiga yozing!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h05-11-buyurtma-qiyinmi.mp4",
+   "out": "reels/h05-11-buyurtma-qiyinmi-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Buyurtma berish qiyin deb o'ylaysizmi?"
+    ],
+    [
+     2.95,
+     "Bir: botni ochasiz."
+    ],
+    [
+     4.55,
+     "Ikki: rasm yuborasiz."
+    ],
+    [
+     6.25,
+     "Uch: tasdiqlaysiz. Osh damlashdan oson!"
+    ],
+    [
+     7.95,
+     "Buyurtma uchun Telegramdagi Metart shop botiga yozing!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h05-12-manu-talaba.mp4",
+   "out": "reels/h05-12-manu-talaba-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Pul kam, sovg'a esa kerakmi?"
+    ],
+    [
+     3.15,
+     "Manchester Yunayted soatini oling."
+    ],
+    [
+     4.95,
+     "To'qson to'qqiz ming so'm."
+    ],
+    [
+     6.85,
+     "Narxini do'stingizga aytmaymiz!"
+    ],
+    [
+     8.85,
+     "Buyurtma uchun Telegramdagi Metart shop botiga yozing!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h05-13-dadam-hammasi-bor.mp4",
+   "out": "reels/h05-13-dadam-hammasi-bor-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Dadangiz hech narsa kerakmas deydimi?"
+    ],
+    [
+     3.15,
+     "Futbol ko'radimi?"
+    ],
+    [
+     4.75,
+     "Yo Nasafchimi?"
+    ],
+    [
+     6.25,
+     "Yo garajdan chiqmaydimi? Soati bor!"
+    ],
+    [
+     8.15,
+     "Buyurtma uchun Telegramdagi Metart shop botiga yozing!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h05-14-narx-sorama.mp4",
+   "out": "reels/h05-14-narx-sorama-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Narxi qancha deysizmi? Mana javob."
+    ],
+    [
+     2.95,
+     "O'ttiz santimetr — bir yuz yigirma ming."
+    ],
+    [
+     4.75,
+     "Qirq santimetr — bir yuz ellik."
+    ],
+    [
+     6.65,
+     "Oltmish santimetr — ikki yuz ellik ming."
+    ],
+    [
+     8.75,
+     "Buyurtma uchun Telegramdagi Metart shop botiga yozing!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h05-15-liverpool-yurak.mp4",
+   "out": "reels/h05-15-liverpool-yurak-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "O'yin tugadi. Endi devorga qaraysizmi?"
+    ],
+    [
+     3.15,
+     "Qizili — yurakdan kuyganlarga."
+    ],
+    [
+     4.95,
+     "Qorasi — vazminlarga."
+    ],
+    [
+     6.75,
+     "Qaysi biri sizga yarashadi?"
+    ],
+    [
+     8.55,
+     "Buyurtma uchun Telegramdagi Metart shop botiga yozing!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h05-16-ayamga-gul.mp4",
+   "out": "reels/h05-16-ayamga-gul-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Ayangizning gullari tokchaga sig'mayaptimi?"
+    ],
+    [
+     3.15,
+     "Mana, metall stend."
+    ],
+    [
+     4.75,
+     "G'ildiragi bor, surish oson."
+    ],
+    [
+     6.55,
+     "Deraza ham nihoyat ochiladi!"
+    ],
+    [
+     8.45,
+     "Buyurtma uchun Telegramdagi Metart shop botiga yozing!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h05-17-ronaldo-7.mp4",
+   "out": "reels/h05-17-ronaldo-7-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "O'g'lingiz maktabga uyg'onmayaptimi?"
+    ],
+    [
+     3.15,
+     "Ronaldo allaqachon turgan!"
+    ],
+    [
+     4.95,
+     "Narxi bir yuz qirq to'qqiz ming."
+    ],
+    [
+     6.95,
+     "Siu, darsga yugurdik!"
+    ],
+    [
+     8.65,
+     "Buyurtma uchun Telegramdagi Metart shop botiga yozing!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h05-18-mancity-ustida.mp4",
+   "out": "reels/h05-18-mancity-ustida-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Mehmon kimga muxlisligingizni biladimi?"
+    ],
+    [
+     3.15,
+     "Endi so'rab o'tirmaydi."
+    ],
+    [
+     4.75,
+     "Man Siti soati — bir yuz ellik ming."
+    ],
+    [
+     6.95,
+     "Yunaytedchi mehmonga choy yo'q. Hazil!"
+    ],
+    [
+     8.85,
+     "Buyurtma uchun Telegramdagi Metart shop botiga yozing!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h05-19-dost-chegirma.mp4",
+   "out": "reels/h05-19-dost-chegirma-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Nega to'liq narx to'laysiz?"
+    ],
+    [
+     3.15,
+     "Do'stingizni taklif qiling."
+    ],
+    [
+     4.85,
+     "Ikkalangizga o'n foiz chegirma."
+    ],
+    [
+     6.85,
+     "Do'stlik foydali bo'lsin-da!"
+    ],
+    [
+     8.75,
+     "Buyurtma uchun Telegramdagi Metart shop botiga yozing!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h05-20-oxirgi-hafta.mp4",
+   "out": "reels/h05-20-oxirgi-hafta-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Yana o'ttiz birinchi dekabrda yugurasizmi?"
+    ],
+    [
+     3.15,
+     "Hozir buyurtma bering."
+    ],
+    [
+     4.85,
+     "Bemalol o'rab ham qo'yasiz."
+    ],
+    [
+     6.65,
+     "Bayramda esa choy ichib o'tirasiz!"
+    ],
+    [
+     8.55,
+     "Buyurtma uchun Telegramdagi Metart shop botiga yozing!"
+    ]
+   ]
+  },
+  {
+   "video": "reels/h05-21-soat-bormi.mp4",
+   "out": "reels/h05-21-soat-bormi-ovoz.mp4",
+   "lines": [
+    [
+     0.15,
+     "Uyingizdagi soatni kimdir maqtaganmi?"
+    ],
+    [
+     3.15,
+     "Mana buni so'rashadi."
+    ],
+    [
+     4.85,
+     "Buni rasmga olishadi."
+    ],
+    [
+     6.65,
+     "Bunisini esa so'rab ketishadi!"
+    ],
+    [
+     8.65,
+     "Buyurtma uchun Telegramdagi Metart shop botiga yozing!"
+    ]
+   ]
+  }
+ ]
+}

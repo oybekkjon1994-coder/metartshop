@@ -1,0 +1,108 @@
+[
+ {
+  "id": "k40-cta-2hafta",
+  "src": "img/real-madrid-soat-2.jpg",
+  "title": "Yangi yilga 2 hafta. Sovg‘a tayyormi?",
+  "sub": "Botda tanlang · До Нового года 2 недели",
+  "size": 96
+ },
+ {
+  "id": "k41-real-oq",
+  "src": "ig/src/44671aad.jpg",
+  "title": "Realchi do‘stga",
+  "sub": "Rangi tanlovda · Часы «Реал Мадрид»",
+  "size": 116,
+  "price": "150 000 so‘m"
+ },
+ {
+  "id": "k42-barca-plakat",
+  "src": "ig/src/672cc789.jpg",
+  "title": "Plakat emas, metall",
+  "sub": "Barselona soati · Часы «Барселона»",
+  "size": 116,
+  "price": "150 000 so‘m"
+ },
+ {
+  "id": "k43-cta-logo2",
+  "src": "ig/src/51662a62.jpg",
+  "title": "Logotipingiz soat bo‘lsa-chi?",
+  "sub": "Botga yuboring, darhol ko‘ring · Отправьте логотип",
+  "size": 100,
+  "white": true
+ },
+ {
+  "id": "k44-mancity",
+  "src": "img/man-city-soat-1.jpg",
+  "title": "Man City",
+  "sub": "Часы «Манчестер Сити»",
+  "size": 120,
+  "price": "150 000 so‘m"
+ },
+ {
+  "id": "k45-cta-devor",
+  "src": "img/liverpool-soat-2.jpg",
+  "title": "Devoringizda ko‘rib, keyin oling",
+  "sub": "Xona rasmini botga yuboring · Примерьте на стену",
+  "size": 100
+ },
+ {
+  "id": "k46-olcham",
+  "src": "img/tufli-soat-1.jpg",
+  "title": "O‘z dizayningiz 120 000 so‘mdan",
+  "sub": "30 sm · 40 sm · 50 sm · 60 sm · По вашему дизайну",
+  "size": 96
+ },
+ {
+  "id": "k47-itidish",
+  "src": "img/ismli-idish-1.jpg",
+  "title": "Idishiga ismini yozamiz",
+  "sub": "Uy hayvoningizga · Миска с кличкой",
+  "size": 112
+ },
+ {
+  "id": "k48-ronaldo",
+  "src": "img/ronaldo-soat-1.jpg",
+  "title": "Siuuu! Soat bo‘ldi",
+  "sub": "Ronaldo muxlisiga · Часы «Роналду»",
+  "size": 116,
+  "price": "149 000 so‘m"
+ },
+ {
+  "id": "k49-dost10",
+  "src": "img/arsenal-soat-1.jpg",
+  "title": "Do‘stingiz bilan 10% chegirma",
+  "sub": "Ikkalangizga ham · Скидка 10% обоим",
+  "size": 100
+ },
+ {
+  "id": "k50-dxf",
+  "src": "ig/src/0efad97f.jpg",
+  "title": "DXF tashlang, narxni oling",
+  "sub": "1–2 mm: 3 500 so‘m/metr · Цена резки сразу",
+  "size": 104,
+  "white": true
+ },
+ {
+  "id": "k51-chelsea",
+  "src": "img/chelsea-soat-1.jpg",
+  "title": "Chelsea",
+  "sub": "Chelsea soati · Часы «Челси»",
+  "size": 120,
+  "price": "150 000 so‘m"
+ },
+ {
+  "id": "k52-cta-kech",
+  "src": "img/gerb-soat-1.jpg",
+  "title": "31-dekabrni kutmang",
+  "sub": "Buyurtma ochiq · Закажите подарок сейчас",
+  "size": 112
+ },
+ {
+  "id": "k53-manu",
+  "src": "ig/src/d5049066.jpg",
+  "title": "100 mingdan arzon sovg‘a",
+  "sub": "Manchester United · Часы «МЮ»",
+  "size": 104,
+  "price": "99 000 so‘m"
+ }
+]
