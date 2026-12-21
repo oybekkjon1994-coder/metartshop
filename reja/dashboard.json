@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-21 15:49",
+ "updated": "2026-12-22 01:18",
  "dollar": {
-  "rate": 12119,
-  "diff": -50,
+  "rate": 12071,
+  "diff": -48,
   "manba": "CBU"
  },
  "obhavo": {
-  "temp": 4,
-  "desc": "To'liq bulutli",
-  "hi": 4,
-  "lo": -2
+  "temp": -2,
+  "desc": "Qor",
+  "hi": -2,
+  "lo": -7
  },
  "instagram": {
   "username": "metart_shop",
-  "followers": 6015,
+  "followers": 6013,
   "media_count": 169,
   "posts": [
    {
