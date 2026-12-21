@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-21 07:17",
+ "updated": "2026-12-21 15:49",
  "dollar": {
   "rate": 12119,
   "diff": -50,
   "manba": "CBU"
  },
  "obhavo": {
-  "temp": 0,
-  "desc": "Bulutli",
-  "hi": 3,
+  "temp": 4,
+  "desc": "To'liq bulutli",
+  "hi": 4,
   "lo": -2
  },
  "instagram": {
