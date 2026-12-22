@@ -1,0 +1,89 @@
+[
+ {
+  "id": "k54-cta-logo3",
+  "src": "ig/src/51662a62.jpg",
+  "title": "Logotipingizni botga tashlang",
+  "sub": "Soatingizni darhol ko‘rasiz · Отправьте логотип боту",
+  "size": 104,
+  "white": true
+ },
+ {
+  "id": "k55-oqborilar",
+  "src": "ig/src/oq-borilar-kesik.jpg",
+  "title": "Oq bo‘rilar 2026",
+  "sub": "Jahon chempionati yili · «Белые волки»",
+  "size": 112,
+  "price": "200 000 so‘m"
+ },
+ {
+  "id": "k56-cta-qaysiklub",
+  "src": "img/barselona-soat-2.jpg",
+  "title": "Qaysi klub kerak?",
+  "sub": "Botda tanlang · Какой клуб нужен? Выберите в боте",
+  "size": 120
+ },
+ {
+  "id": "k57-cta-xona",
+  "src": "img/real-madrid-soat-2.jpg",
+  "title": "Xonangizga qo‘yib ko‘ring",
+  "sub": "Xona rasmini botga yuboring · Примерьте на свою стену",
+  "size": 104
+ },
+ {
+  "id": "k58-veshalka",
+  "src": "yangi/veshalka-dokon-ai.jpg",
+  "title": "Do‘kon uchun kiyim ilgich",
+  "sub": "O‘lchamini o‘zingiz aytasiz · Металлическая вешалка",
+  "size": 100
+ },
+ {
+  "id": "k59-salfetka",
+  "src": "img/salfetkadon-mashina-1.jpg",
+  "title": "Stolga mashina keldi",
+  "sub": "Metall salfetkadon · Салфетница-машинка",
+  "size": 108
+ },
+ {
+  "id": "k60-cta-dost",
+  "src": "ig/src/92ca88a4.jpg",
+  "title": "Do‘stingizni taklif qiling",
+  "sub": "Ikkalangizga 10% chegirma · Скидка 10% обоим",
+  "size": 104
+ },
+ {
+  "id": "k61-cta-bugun",
+  "src": "img/arsenal-soat-1.jpg",
+  "title": "Bugun buyurtma qabul qilamiz",
+  "sub": "Yangi yil sovg‘asi · Принимаем заказы сегодня",
+  "size": 100
+ },
+ {
+  "id": "k62-kitob",
+  "src": "img/kitob-polka-1.jpg",
+  "title": "Polka ko‘rinmaydi, kitob turadi",
+  "sub": "Ko‘rinmas metall polka · Невидимая полка",
+  "size": 96
+ },
+ {
+  "id": "k63-hilol",
+  "src": "img/hilol-chiroq-1.jpg",
+  "title": "Kechki sokin nur",
+  "sub": "Metall hilol chiroq · Светильник-полумесяц",
+  "size": 116
+ },
+ {
+  "id": "k64-cta-dxf",
+  "src": "ig/src/0efad97f.jpg",
+  "title": "DXF yuboring — narx darhol",
+  "sub": "1–2 mm: 3 500 so‘m/metr · Цена лазерной резки",
+  "size": 100,
+  "white": true
+ },
+ {
+  "id": "k65-yil-yakuni",
+  "src": "img/gerb-soat-1.jpg",
+  "title": "2027 ni yangi soat bilan kutib oling",
+  "sub": "Klub, gerb yoki logotip · Встречайте 2027",
+  "size": 92
+ }
+]
