@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-24 00:06",
+ "updated": "2026-12-24 04:45",
  "dollar": {
-  "rate": 12058,
-  "diff": -13,
+  "rate": 12065,
+  "diff": 7,
   "manba": "CBU"
  },
  "obhavo": {
-  "temp": -9,
+  "temp": -11,
   "desc": "Ochiq",
   "hi": -1,
   "lo": -11
