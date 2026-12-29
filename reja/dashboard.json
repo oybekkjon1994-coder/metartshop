@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-29 17:44",
+ "updated": "2026-12-30 01:50",
  "dollar": {
-  "rate": 12046,
-  "diff": 0,
-  "manba": "bozor"
+  "rate": 12302,
+  "diff": 48,
+  "manba": "CBU"
  },
  "obhavo": {
-  "temp": 0,
+  "temp": -2,
   "desc": "Ochiq",
   "hi": 5,
-  "lo": -5
+  "lo": -3
  },
  "instagram": {
   "username": "metart_shop",
-  "followers": 5999,
+  "followers": 5998,
   "media_count": 169,
   "posts": [
    {
