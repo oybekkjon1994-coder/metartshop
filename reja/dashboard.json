@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-30 14:29",
+ "updated": "2026-12-30 22:45",
  "dollar": {
   "rate": 12302,
   "diff": 48,
   "manba": "CBU"
  },
  "obhavo": {
-  "temp": 5,
+  "temp": 3,
   "desc": "To'liq bulutli",
   "hi": 6,
   "lo": -4
@@ -64,7 +64,9 @@
     "link": "https://www.instagram.com/reel/Dghav5Ahugp/",
     "ts": "2026-12-04"
    }
-  ]
+  ],
+  "stale": true,
+  "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Wednesday, 30-D"
  },
  "kecha_chiqdi": 0,
  "bugun_postlar": [],
