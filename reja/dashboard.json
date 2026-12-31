@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-31 11:43",
+ "updated": "2026-12-31 20:25",
  "dollar": {
   "rate": 12304,
   "diff": 2,
   "manba": "CBU"
  },
  "obhavo": {
-  "temp": 8,
+  "temp": 4,
   "desc": "Ochiq",
-  "hi": 11,
-  "lo": 2
+  "hi": 12,
+  "lo": 0
  },
  "instagram": {
   "username": "metart_shop",
