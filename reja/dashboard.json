@@ -1,13 +1,13 @@
 {
- "updated": "2027-01-01 07:50",
+ "updated": "2027-01-01 16:21",
  "dollar": {
   "rate": 12304,
   "diff": 2,
   "manba": "CBU"
  },
  "obhavo": {
-  "temp": 4,
-  "desc": "Asosan ochiq",
+  "temp": 10,
+  "desc": "To'liq bulutli",
   "hi": 12,
   "lo": 2
  },
